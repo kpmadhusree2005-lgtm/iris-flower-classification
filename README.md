@@ -42,9 +42,6 @@ The model achieved **93.33% test accuracy** on the test dataset.
 [Click here to view my Iris Flower Classification App](https://iris-flower-classification-xfa2divk5bzbyj62ne7iti.streamlit.app/)
 
 ## Project Screenshots
-### Home Page
-![Home Page](screenshots/home_page.png)
-
 ### Setosa Prediction
 ![Setosa](screenshots/setosa_prediction.png)
 
@@ -58,7 +55,8 @@ The model achieved **93.33% test accuracy** on the test dataset.
 ![History](screenshots/prediction_history.png)
 
 ### Model Accuracy
-![Accuracy](screenshots/model_accuracy.png)
+![Accuracy](<img width="1664" height="948" alt="model_accuracy" src="https://github.com/user-attachments/assets/6aa799a3-5fd0-4226-8fb3-2e4a3b75b128" />
+)
 
 ## Author
 Madhu Sree K P
