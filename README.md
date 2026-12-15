@@ -1,1 +1,44 @@
+# 🌸 Iris Flower Classification Using Machine Learning
 
+## About the Project
+This is my machine learning project developed using Python. It predicts the species of an Iris flower based on its sepal and petal measurements. I used the KNN algorithm to build the prediction model and Streamlit to create a simple web application.
+
+## Objectives
+- To classify Iris flowers into three different species.
+- To understand the basics of machine learning.
+- To build an interactive web application for flower prediction.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- Matplotlib
+- Joblib
+
+## Algorithm Used
+**K-Nearest Neighbors (KNN)**
+
+## Model Performance
+The model achieved **93.33% test accuracy** on the test dataset.
+
+## Features
+- Predicts Iris flower species.
+- Displays the predicted flower image.
+- Maintains prediction history.
+- Allows users to download prediction history as a CSV file.
+- Displays model accuracy.
+
+## How to Run the Project
+
+1. Clone this repository.
+2. Install the required packages:
+   `pip install -r requirements.txt`
+3. Run the application:
+   `python -m streamlit run app.py`
+4. Open the local URL displayed in the terminal.
+
+## Live Demo
+[Click here to view my Iris Flower Classification App](https://iris-flower-classification-xfa2divk5bzbyj62ne7iti.streamlit.app/)
+## Author
+Madhu Sree K P
