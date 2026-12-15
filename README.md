@@ -40,5 +40,25 @@ The model achieved **93.33% test accuracy** on the test dataset.
 
 ## Live Demo
 [Click here to view my Iris Flower Classification App](https://iris-flower-classification-xfa2divk5bzbyj62ne7iti.streamlit.app/)
+
+## Project Screenshots
+### Home Page
+![Home Page](screenshots/home_page.png)
+
+### Setosa Prediction
+![Setosa](screenshots/setosa_prediction.png)
+
+### Versicolor Prediction
+![Versicolor](screenshots/versicolor_prediction.png)
+
+### Virginica Prediction
+![Virginica](screenshots/virginica_prediction.png)
+
+### Prediction History
+![History](screenshots/prediction_history.png)
+
+### Model Accuracy
+![Accuracy](screenshots/model_accuracy.png)
+
 ## Author
 Madhu Sree K P
