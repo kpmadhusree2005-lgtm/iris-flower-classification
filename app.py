@@ -3,21 +3,21 @@ import streamlit as st
 import pandas as pd
 import joblib
 
- 1. Page Configuration
+ #1. Page Configuration
 st.set_page_config(
     page_title="Iris Flower Classification",
     page_icon="🌸",
     layout="centered"
 )
 
-2. Load Machine Learning Model
+#2. Load Machine Learning Model
 model = joblib.load("iris_model.pkl")
 
 # Initialize prediction history
 if "prediction_history" not in st.session_state:
     st.session_state.prediction_history = []
 
-3. Custom CSS Design
+#3. Custom CSS Design
 st.markdown("""
 <style>
 
@@ -141,7 +141,7 @@ div[data-testid="stAlert"] p {
 </style>
 """, unsafe_allow_html=True)
 
-4. Application Title
+#4. Application Title
 st.title("🌸 Iris Flower Classification")
 
 
@@ -163,7 +163,7 @@ st.markdown(
 st.divider()
 
 
-5. User Input Section
+#5. User Input Section
 st.subheader("🌼 Enter Flower Measurements")
 col1, col2 = st.columns(2)
 with col1:
@@ -199,7 +199,7 @@ with col2:
 st.divider()
 
 
-6. Prediction Section
+#6. Prediction Section
 if st.button("🌸 Predict Flower"):
 
     new_flower = pd.DataFrame(
@@ -275,7 +275,7 @@ if st.button("🌸 Predict Flower"):
     })
 
 
-7. Prediction History
+#7. Prediction History
 st.divider()
 st.subheader("📋 Prediction History")
 if st.session_state.prediction_history:
